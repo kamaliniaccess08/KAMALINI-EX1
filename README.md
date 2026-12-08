@@ -151,7 +151,7 @@ Step 14: Check the webpage to ensure that the contents are displayed properly.
 
 
 ## OUTPUT:
-
+![image alt](https://github.com/kamaliniaccess08/KAMALINI-EX1/blob/a2add100e72a567952ea41d696a56d7d6756daca/Screenshot%202026-12-08%20211021.png)
 
 ## RESULT:
 Thus, a simple web server was developed using HTML in Notepad, and the list of protocols in the TCP/IP Protocol Suite was successfully displayed in a web browser.
